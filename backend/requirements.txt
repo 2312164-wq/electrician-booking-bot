@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pymongo
+motor
+python-dotenv
+pydantic
+langchain
+langchain-core
+langchain-community
+langchain-groq
+openai
+python-multipart
+certifi
+pymongo==4.6.3 
+motor==3.4.0
